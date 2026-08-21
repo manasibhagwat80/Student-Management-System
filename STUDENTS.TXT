@@ -1,0 +1,4 @@
+1,manav,25,bds,81
+3,ridhi,24,mbbs,97
+4,arav,23,ca,93
+9,jyoti,20,mba,76
